@@ -159,7 +159,7 @@ def gen_base(args):
 
     # complete set of parameter values
     params = OrderedDict([
-        ("mMed", range(500,1500,100)),
+        ("mMed", range(500,1500+100,100)),
         ("mDark", [1,5] + range(10,30,10)),
         ("rinv", [0.0, 0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]),
     ])

@@ -24,5 +24,8 @@ flist = [
     OrderedDict([('channel', 's'), ('mMediator', 1400), ('mDark', 5), ('rinv', 0.3), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 33), ('firstPart', 1)]),
     OrderedDict([('channel', 's'), ('mMediator', 1400), ('mDark', 20), ('rinv', 0.4), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 33), ('firstPart', 1)]),
     OrderedDict([('channel', 's'), ('mMediator', 1400), ('mDark', 20), ('rinv', 1.0), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 33), ('firstPart', 1)]),
-    OrderedDict([('channel', 's'), ('mMediator', 1400), ('mDark', 20), ('rinv', 0.0), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 16), ('firstPart', 1)]),
+    OrderedDict([('channel', 's'), ('mMediator', 1500), ('mDark', 20), ('rinv', 0.2), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 33), ('firstPart', 1)]),
+    OrderedDict([('channel', 's'), ('mMediator', 1500), ('mDark', 20), ('rinv', 0.8), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 33), ('firstPart', 1)]),
+    OrderedDict([('channel', 's'), ('mMediator', 1200), ('mDark', 20), ('rinv', 0.0), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 16), ('firstPart', 1)]),
+    OrderedDict([('channel', 's'), ('mMediator', 1500), ('mDark', 20), ('rinv', 0.0), ('alpha', 'peak'), ('maxEvents', 2000), ('nParts', 16), ('firstPart', 1)]),
 ]
